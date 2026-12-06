@@ -1,0 +1,43 @@
+{
+  "application_version": "0.2",
+  "frozen_engine_schema": "ASTRO-TRUST-scalar-v0.1",
+  "core_sha256": "4a531cfe61a0596374c70abe26c589c7630ac7c0880eec9df99a8dcd3ec548ec",
+  "core_byte_parity": true,
+  "synthetic_records": 106,
+  "exact_record_parity": 106,
+  "certificates": 104,
+  "holds": 2,
+  "invalid_inputs_rejected": 4,
+  "browser_export_records_verified": 4,
+  "tampered_certificate_rejections": 2,
+  "ui": {
+    "passed": 23,
+    "checks": [
+      "Default synthetic ABOVE evaluated",
+      "Control and proof plots visible",
+      "Default JSON exact margin",
+      "Saved context",
+      "Interval example NOT_ABOVE and no point imputation",
+      "HOLD example no certificate",
+      "Three contexts comparison",
+      "Comparison JSON",
+      "Comparison CSV",
+      "Control CSV roundtrip source",
+      "Import resets admission and prior evidence",
+      "Admission required",
+      "Imported certificate untrusted",
+      "Recompute imported context exact parity",
+      "Edit invalidates certificate and admission",
+      "Insufficient controls rejected",
+      "Reversed bounds rejected",
+      "New context clears inputs",
+      "Clear comparison",
+      "Cancel clears certificate",
+      "Printable PDF generated",
+      "No mobile horizontal overflow",
+      "No JavaScript errors"
+    ],
+    "scope": "Chromium set_content; synthetic only; navigation blocked by environment"
+  },
+  "scope": "software QA only; no new science; no changes to J12"
+}
