@@ -1,23 +1,31 @@
-# ASTRO-TRUST — browser research prototype v0.1
+# ASTRO-TRUST — public scientific evidence workspace v0.2
 
-A client-side tool for evidence-conditioned JWST/NIRCam measurement review, using previously admitted scalar contrasts and finite control intervals. Open `index.html` in a modern browser. No installation, account, Python runtime or network request is required for evaluation.
+**[Open the web application](https://shaikhamalkawi-ux.github.io/astro-trust-jwst/)**
 
-## Use
-1. Load the synthetic example, or enter an already admitted source/control context.
-2. Supply the source contrast and 30–2,000 control scalars or finite intervals, all in the same units.
-3. Confirm the admission declaration and evaluate the context.
-4. Export the JSON evidence for independent verification.
+A client-side tool for evidence-conditioned JWST/NIRCam measurement review using previously admitted scalar contrasts and finite control intervals. Open `index.html` in a modern browser; the deployed copy is `docs/index.html`. No Python runtime, account, network request for evaluation, or external JavaScript library is required.
 
-The confirmation is a user declaration, not an automated provenance audit. No input is sent to a server.
+## Quick start
 
-## Scientific scope
-The statistic is G = |s − median(d)| − Q95(|d − median(d)|), with Type-7 quantiles. The implementation uses exact rational arithmetic on represented binary64 inputs and conservative finite-interval coverage, with epsilon 1e-12 and a strict arithmetic guard of 1e-10. Uniform labels require complete verified coverage. Resource limits or uncertified cells return HOLD. HOLD is not a certified negative finding.
+1. The application opens with a synthetic ABOVE example and its evaluated result. Choose the NOT_ABOVE or HOLD example to explore other outcomes.
+2. For your own context, enter a source contrast and 30–2,000 control scalars or finite intervals in the same units. Paste values or import a CSV/JSON context. The CSV template illustrates the accepted format. Confirm the admission declaration and evaluate.
+3. Review the reporting margin for exact inputs, the certified one-sided bound (if available), the covered median-centre range and proof attempts. The charts show original control bounds and certified cell bounds, not inferred missing data.
+4. Export exact JSON evidence, summary/controls CSV, or a print-ready report. Add up to 30 contexts to a session-only comparison table; export the comparison before closing. This table does not rank methods.
 
-This bounded scalar module does not retrieve MAST data, process FITS files, calibrate JWST exposures, construct local donor masks, establish pixel realizability or absolute flux accuracy, or rank processing quality. Synthetic examples and software tests are not independent astronomical validation.
+Imported JSON is treated as input only: previous labels and certificates are not trusted. All numerical evaluation remains local. The admission checkbox is a user declaration, not a provenance verification. Editing a context invalidates the previous result and declaration.
+
+## Scientific scope and numerical contract
+
+G = |s − median(d)| − Q95(|d − median(d)|), with Type-7 quantiles. The v0.2 interface preserves the v0.1 exact rational engine byte-for-byte, including binary64 input semantics, epsilon 1e-12, strict arithmetic guard 1e-10 and resource limits. The engine and evidence schema remain `ASTRO-TRUST-scalar-v0.1`; the application interface is v0.2. A uniform label requires complete verified median-centre coverage. The displayed certified global one-sided bound is the minimum of certified lower cell bounds (ABOVE), or maximum of certified upper cell bounds (NOT_ABOVE). It is sufficient for the decision, not necessarily the sharp attainable extremum. HOLD is not a certified negative finding. Nondegenerate control intervals do not receive point estimates of G. Rounded chart/card values are for presentation only; exact fractions remain in JSON.
+
+This scalar module does not retrieve MAST data, process FITS, calibrate JWST observations, construct local donor masks, establish pixel realizability or absolute flux accuracy, or rank processing quality. Synthetic software tests do not constitute independent astronomical validation. Scientific manuscript results are unchanged.
 
 ## Reproducibility
-- `node test.js` exercises the embedded browser arithmetic on 106 synthetic contexts and four invalid inputs and creates `synthetic_test_results.json`.
-- `python verify.py synthetic_test_results.json` independently checks exact complete-data values, cell bounds, and certificate coverage using standard-library Fraction.
-- `python verify.py astro-trust-context.json` checks an exported report.
 
-The public application is separate from the complete scientific manuscript, original observational data and protected research archive. The authors have not yet specified a software reuse license; no additional reuse license is granted by this README.
+- `node test.js` evaluates 106 synthetic contexts and rejects four invalid inputs; creates `synthetic_test_results.json`.
+- `python verify.py synthetic_test_results.json` independently checks exact complete-input values, cell bounds, and certificate coverage using standard-library Fraction.
+- `python verify.py astro-trust-context.json` checks an exported report; the verifier also accepts an array of reports. A HOLD record is not a proof certificate.
+- `RELEASE_QA.json` records exact v0.1/v0.2 numerical parity and local browser testing. The test environment uses Chromium document injection because direct browser navigation is blocked there.
+
+## Availability and reuse
+
+The public application is separate from the complete manuscript, original observational data and protected research archive. The authors have not yet specified a software reuse license; no additional reuse license is granted by this README.
