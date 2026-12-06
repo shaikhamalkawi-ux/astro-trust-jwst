@@ -1,0 +1,7 @@
+const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/strict');
+const html=fs.readFileSync(__dirname+'/index.html','utf8'); const match=html.match(/<script id="core">([\s\S]*?)<\/script>/);assert(match);const ctx={module:{exports:{}}};vm.createContext(ctx);vm.runInContext(match[1],ctx);const {evaluate}=ctx.module.exports;
+const rows=Array.from({length:30},(_,i)=>{const x=String((i%5-2)/10);return [x,x]});const wide=Array.from({length:30},()=>['-1','1']);const tight=Array.from({length:31},(_,i)=>[String(i-15),String(i-15+0.001)]);
+const cases=[evaluate('3',rows),evaluate('0',rows),evaluate('0',Array.from({length:30},()=>['0','0'])),evaluate('0',wide,32),evaluate('100',tight),evaluate('0',tight)];assert.deepEqual(cases.map(x=>x.decision),['ABOVE','NOT_ABOVE','HOLD','HOLD','ABOVE','NOT_ABOVE']);
+let seed=42;const rand=()=>{seed=(1664525*seed+1013904223)>>>0;return seed/4294967296};for(let j=0;j<100;j++){const r=Array.from({length:30+j%11},()=>{let x=(rand()-.5)*10;return [String(x),String(x)]});cases.push(evaluate(String((rand()-.5)*50),r,128))}
+for(const [s,r] of [['NaN',rows],['0',rows.slice(0,29)],['0',[...rows.slice(1),['2','1']]],['0',[...rows.slice(1),['-Infinity','1']]]])assert.throws(()=>evaluate(s,r));
+fs.writeFileSync(__dirname+'/synthetic_test_results.json',JSON.stringify(cases,null,2)+'\n');console.log('PASS 106 synthetic evaluation records and 4 invalid input rejection cases');
