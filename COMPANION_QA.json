@@ -4,5 +4,35 @@
   "grid_completions_checked": 25448,
   "grid_max_attained": 80,
   "invalid_inputs_rejected": 5,
-  "scope": "New companion core executed in JavaScript isolate; finite synthetic grid is not proof, physical validation or manuscript reproduction. Browser UI not yet tested."
+  "scope": "New core executed in JS isolate; finite synthetic grid is not proof or manuscript reproduction.",
+  "html_sha256": "8016aa5755e839f490d02c7339fead568e5c3791f251522d3c9eceabc6d06014",
+  "html_git_blob": "e8c7340b8bfefb86878f7a0f046d970492317259",
+  "browser": {
+    "count": 18,
+    "checks": [
+      "standalone document rendered",
+      "admission is required",
+      "synthetic negative result",
+      "downloaded exact result checked by Python Fraction",
+      "editing clears declaration and stale export",
+      "expanded error bound independently checked",
+      "pixel bridge exact mapping",
+      "CSV export includes 30 control rows",
+      "CSV import resets admission",
+      "reversed interval rejected",
+      "positive upper does not certify ABOVE",
+      "shared support minimum and feasible selected plan",
+      "budget edit invalidates export",
+      "invalid budget rejected",
+      "budget example reset works",
+      "mobile layout has no horizontal overflow",
+      "no uncaught JavaScript errors",
+      "no remote requests during evaluation"
+    ],
+    "scope": "Exact standalone HTML bytes injected into local Chromium; file navigation blocked by environment policy. Not live GitHub Pages navigation."
+  },
+  "old_core_byte_parity": true,
+  "scientific_reproduction": "NOT_EXECUTED",
+  "physical_validation": "HOLD",
+  "license": "unchanged, pending author decision"
 }
