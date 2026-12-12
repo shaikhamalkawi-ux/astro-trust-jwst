@@ -1,0 +1,203 @@
+{
+  "baseline_exact_margin_matches": 132,
+  "contexts": 132,
+  "endpoint_attainment_checks": 792,
+  "gate_thresholds": [
+    15,
+    20,
+    25,
+    30,
+    35,
+    40
+  ],
+  "quantiles": [
+    "37/40",
+    "19/20",
+    "39/40"
+  ],
+  "rows": [
+    {
+      "min_complete_controls": 15,
+      "not_certified_by_upper_bound": 98,
+      "p": "37/40",
+      "reporting_contexts_eligible": 72,
+      "support_contexts_eligible": 24,
+      "uniform_negative_all": 34,
+      "uniform_negative_with_complete_support": 24,
+      "uniform_negative_without_complete_support": 10
+    },
+    {
+      "min_complete_controls": 20,
+      "not_certified_by_upper_bound": 98,
+      "p": "37/40",
+      "reporting_contexts_eligible": 33,
+      "support_contexts_eligible": 11,
+      "uniform_negative_all": 34,
+      "uniform_negative_with_complete_support": 13,
+      "uniform_negative_without_complete_support": 21
+    },
+    {
+      "min_complete_controls": 25,
+      "not_certified_by_upper_bound": 98,
+      "p": "37/40",
+      "reporting_contexts_eligible": 0,
+      "support_contexts_eligible": 0,
+      "uniform_negative_all": 34,
+      "uniform_negative_with_complete_support": 0,
+      "uniform_negative_without_complete_support": 34
+    },
+    {
+      "min_complete_controls": 30,
+      "not_certified_by_upper_bound": 98,
+      "p": "37/40",
+      "reporting_contexts_eligible": 0,
+      "support_contexts_eligible": 0,
+      "uniform_negative_all": 34,
+      "uniform_negative_with_complete_support": 0,
+      "uniform_negative_without_complete_support": 34
+    },
+    {
+      "min_complete_controls": 35,
+      "not_certified_by_upper_bound": 98,
+      "p": "37/40",
+      "reporting_contexts_eligible": 0,
+      "support_contexts_eligible": 0,
+      "uniform_negative_all": 34,
+      "uniform_negative_with_complete_support": 0,
+      "uniform_negative_without_complete_support": 34
+    },
+    {
+      "min_complete_controls": 40,
+      "not_certified_by_upper_bound": 98,
+      "p": "37/40",
+      "reporting_contexts_eligible": 0,
+      "support_contexts_eligible": 0,
+      "uniform_negative_all": 34,
+      "uniform_negative_with_complete_support": 0,
+      "uniform_negative_without_complete_support": 34
+    },
+    {
+      "min_complete_controls": 15,
+      "not_certified_by_upper_bound": 87,
+      "p": "19/20",
+      "reporting_contexts_eligible": 72,
+      "support_contexts_eligible": 24,
+      "uniform_negative_all": 45,
+      "uniform_negative_with_complete_support": 31,
+      "uniform_negative_without_complete_support": 14
+    },
+    {
+      "min_complete_controls": 20,
+      "not_certified_by_upper_bound": 87,
+      "p": "19/20",
+      "reporting_contexts_eligible": 33,
+      "support_contexts_eligible": 11,
+      "uniform_negative_all": 45,
+      "uniform_negative_with_complete_support": 16,
+      "uniform_negative_without_complete_support": 29
+    },
+    {
+      "min_complete_controls": 25,
+      "not_certified_by_upper_bound": 87,
+      "p": "19/20",
+      "reporting_contexts_eligible": 0,
+      "support_contexts_eligible": 0,
+      "uniform_negative_all": 45,
+      "uniform_negative_with_complete_support": 0,
+      "uniform_negative_without_complete_support": 45
+    },
+    {
+      "min_complete_controls": 30,
+      "not_certified_by_upper_bound": 87,
+      "p": "19/20",
+      "reporting_contexts_eligible": 0,
+      "support_contexts_eligible": 0,
+      "uniform_negative_all": 45,
+      "uniform_negative_with_complete_support": 0,
+      "uniform_negative_without_complete_support": 45
+    },
+    {
+      "min_complete_controls": 35,
+      "not_certified_by_upper_bound": 87,
+      "p": "19/20",
+      "reporting_contexts_eligible": 0,
+      "support_contexts_eligible": 0,
+      "uniform_negative_all": 45,
+      "uniform_negative_with_complete_support": 0,
+      "uniform_negative_without_complete_support": 45
+    },
+    {
+      "min_complete_controls": 40,
+      "not_certified_by_upper_bound": 87,
+      "p": "19/20",
+      "reporting_contexts_eligible": 0,
+      "support_contexts_eligible": 0,
+      "uniform_negative_all": 45,
+      "uniform_negative_with_complete_support": 0,
+      "uniform_negative_without_complete_support": 45
+    },
+    {
+      "min_complete_controls": 15,
+      "not_certified_by_upper_bound": 63,
+      "p": "39/40",
+      "reporting_contexts_eligible": 72,
+      "support_contexts_eligible": 24,
+      "uniform_negative_all": 69,
+      "uniform_negative_with_complete_support": 44,
+      "uniform_negative_without_complete_support": 25
+    },
+    {
+      "min_complete_controls": 20,
+      "not_certified_by_upper_bound": 63,
+      "p": "39/40",
+      "reporting_contexts_eligible": 33,
+      "support_contexts_eligible": 11,
+      "uniform_negative_all": 69,
+      "uniform_negative_with_complete_support": 25,
+      "uniform_negative_without_complete_support": 44
+    },
+    {
+      "min_complete_controls": 25,
+      "not_certified_by_upper_bound": 63,
+      "p": "39/40",
+      "reporting_contexts_eligible": 0,
+      "support_contexts_eligible": 0,
+      "uniform_negative_all": 69,
+      "uniform_negative_with_complete_support": 0,
+      "uniform_negative_without_complete_support": 69
+    },
+    {
+      "min_complete_controls": 30,
+      "not_certified_by_upper_bound": 63,
+      "p": "39/40",
+      "reporting_contexts_eligible": 0,
+      "support_contexts_eligible": 0,
+      "uniform_negative_all": 69,
+      "uniform_negative_with_complete_support": 0,
+      "uniform_negative_without_complete_support": 69
+    },
+    {
+      "min_complete_controls": 35,
+      "not_certified_by_upper_bound": 63,
+      "p": "39/40",
+      "reporting_contexts_eligible": 0,
+      "support_contexts_eligible": 0,
+      "uniform_negative_all": 69,
+      "uniform_negative_with_complete_support": 0,
+      "uniform_negative_without_complete_support": 69
+    },
+    {
+      "min_complete_controls": 40,
+      "not_certified_by_upper_bound": 63,
+      "p": "39/40",
+      "reporting_contexts_eligible": 0,
+      "support_contexts_eligible": 0,
+      "uniform_negative_all": 69,
+      "uniform_negative_with_complete_support": 0,
+      "uniform_negative_without_complete_support": 69
+    }
+  ],
+  "scope": "Post-result Type-7 sensitivity on same frozen single-exposure all-control box; k changes completeness admission only; a failure of the upper test is not a certified opposing completion; no threshold selection, no external generalization.",
+  "status": "PASS",
+  "support_contexts": 44
+}

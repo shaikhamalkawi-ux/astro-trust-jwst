@@ -24,3 +24,7 @@ SHA-256 of data ZIP: `7b409aa2630fc0fb5807fb19b3f63ebc8f1944e13b2a6049052a72ff32
 ## Scope and rights
 
 This enables public ledger-level numerical reproduction of the specified five stages. It does not reproduce all original FITS preprocessing, other historical observational experiments, pipeline calibration, or independent physical validation; the original source/derived FITS and other protected research artifacts remain outside this release. All conclusions are conditional on the declared scalar/stencil model. No new scientific results or new reuse license are asserted. Third-party rights remain unchanged.
+
+## Post-result percentile and completeness diagnostic
+
+See [`qk/README.md`](qk/README.md) for the independently rechecked exact sensitivity calculation on the frozen public ledger. The primary Q95 and 30-control definition is unchanged. No new exposures or physical validation are claimed.
