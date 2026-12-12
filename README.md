@@ -43,3 +43,7 @@ See [`replay/README.md`](replay/README.md) for the original P4 and J16–J19 sci
 ## Public numerical evidence (J20)
 
 The [public evidence release](public_evidence/README.md) now supplies the exact numerical inputs required for the P4 and J16–J19 ledger-level replay without the private archive. Download the repository and run `python public_evidence/run_public_replay.py new_output`. All five stages were individually replayed with these reduced public inputs; 13/13 original result hashes matched. No FITS products or private archives are redistributed. Full observation-to-result reproduction and physical calibration remain outside this release.
+
+## Browser companion v0.3.1 — public evidence linked
+
+The [exact companion](https://shaikhamalkawi-ux.github.io/astro-trust-jwst/exact-companion.html) now includes a loadable archived PANORAMIC source-8 example (125 controls), an Excel-compatible control CSV, the public numerical evidence ZIP and links to the replay instructions and QA. Decimal endpoints are outward-rounded to 18 places, conservatively enclosing the archived rational inputs; the archived and browser bounds are distinguished. Both numerical cores are unchanged. The updated local browser checks passed 35/35 and the exported archived-example result passed the independent Fraction verifier. `PUBLIC_APP_QA.json` records the scope. The full manuscript ledger replay remains a separate Python workflow, not a browser FITS or calibration pipeline.

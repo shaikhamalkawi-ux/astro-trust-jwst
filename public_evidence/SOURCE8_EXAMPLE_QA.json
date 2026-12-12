@@ -1,0 +1,14 @@
+{
+  "context": "PANORAMIC source 8, dilate5, OFF to MEDIAN",
+  "unit": "DN/s",
+  "control_count": 125,
+  "source_exact": "369567/16777216",
+  "source_lower": "0.022027909755706787",
+  "source_upper": "0.022027909755706788",
+  "original_maximum": "-31942523/2684354560",
+  "decimal_enclosure_maximum": "-59497585520148269/5000000000000000000",
+  "certificate": "NOT_ABOVE",
+  "rounding": "Outward to 18 decimal places for both source and control endpoints; conservative enclosure, not a byte-identical ledger replay.",
+  "public_archive_sha256": "7b409aa2630fc0fb5807fb19b3f63ebc8f1944e13b2a6049052a72ff32026113",
+  "csv_sha256": "57da7d4247d6904996b90c6348350759652a17c2e480d7956ea2bd33c4df0160"
+}
