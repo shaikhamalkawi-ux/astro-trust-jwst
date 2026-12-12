@@ -34,5 +34,11 @@
   "old_core_byte_parity": true,
   "scientific_reproduction": "NOT_EXECUTED",
   "physical_validation": "HOLD",
-  "license": "unchanged, pending author decision"
+  "license": "unchanged, pending author decision",
+  "node_replay": "PASS: exact fetched Git blob; 80 grids / 25448 completions",
+  "independent_python_export_verification": {
+    "passed": 4,
+    "tamper_rejections": 4,
+    "git_blob": "62c41316173c43e7446d22a6ec23db119ebd411d"
+  }
 }
