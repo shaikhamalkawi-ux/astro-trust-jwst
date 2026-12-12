@@ -47,3 +47,7 @@ The [public evidence release](public_evidence/README.md) now supplies the exact 
 ## Browser companion v0.3.1 — public evidence linked
 
 The [exact companion](https://shaikhamalkawi-ux.github.io/astro-trust-jwst/exact-companion.html) now includes a loadable archived PANORAMIC source-8 example (125 controls), an Excel-compatible control CSV, the public numerical evidence ZIP and links to the replay instructions and QA. Decimal endpoints are outward-rounded to 18 places, conservatively enclosing the archived rational inputs; the archived and browser bounds are distinguished. Both numerical cores are unchanged. The updated local browser checks passed 35/35 and the exported archived-example result passed the independent Fraction verifier. `PUBLIC_APP_QA.json` records the scope. The full manuscript ledger replay remains a separate Python workflow, not a browser FITS or calibration pipeline.
+
+## Research papers and references
+
+The [searchable reference library](https://shaikhamalkawi-ux.github.io/astro-trust-jwst/references.html) is linked from both browser applications. It covers all 38 J20 cited records and the historical P01–P16 collection (four overlaps; 50 distinct records, 54 listings). The [CSV and JSON registers](references/) provide source and identified full-text routes. Third-party PDFs are not mirrored, external full-text availability is not guaranteed, and historical references are distinguished from the cited bibliography. The numerical code and input data remain unchanged.

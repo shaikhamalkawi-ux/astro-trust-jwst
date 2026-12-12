@@ -1,0 +1,41 @@
+{
+  "cited_bibitems": 38,
+  "historical_papers": 16,
+  "cross_listed": 4,
+  "distinct_records": 50,
+  "listings": 54,
+  "unique_ids": 54,
+  "links": 101,
+  "data_and_app_scope": "Navigation-only changes, all existing script blocks identical; no new science or PDF mirroring.",
+  "status_counts": {
+    "Public preprint route; exact cited version where specified": 10,
+    "Public preprint route (alternate to cited edition)": 7,
+    "NeurIPS proceedings and public preprint route": 1,
+    "External full-text route found; redistribution rights not inferred": 9,
+    "Official source / proceedings / documentation": 5,
+    "Publisher DOI and author publications page; extended-version repository link could not be opened during this check": 1,
+    "Official Sandia report record / OSTI via DOI; full PDF availability not retested": 1,
+    "Open proceedings landing page": 2,
+    "Publisher open archive indicated; follow publisher link": 1,
+    "Official technical-report PDF link": 1
+  },
+  "source_sha256": "df0cb137823fa9c264e0fab512b19c7a379f27dd8c581c0dd37141a97e1b4cda",
+  "link_availability_boundary": "Reference identifiers and known access routes; not an exhaustive live link test. Publisher-only entries remain explicitly access-limited.",
+  "browser_checks": {
+    "count": 11,
+    "checks": [
+      "initial count",
+      "J20 filter",
+      "legacy filter",
+      "identifier search",
+      "no matches",
+      "reset",
+      "mobile layout",
+      "download links",
+      "index.html navigation",
+      "exact-companion.html navigation",
+      "no errors"
+    ],
+    "scope": "Local Chromium document injection, no live link navigation"
+  }
+}

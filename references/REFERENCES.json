@@ -1,0 +1,831 @@
+[
+  {
+    "group": "J20 cited",
+    "id": "Akinshin2022",
+    "author_year": "Akinshin(2022)",
+    "citation": "Akinshin A., 2022, Quantile absolute deviation. arXiv:2208.13459. https://arxiv.org/abs/2208.13459",
+    "primary_url": "https://arxiv.org/abs/2208.13459",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2208.13459"
+      ]
+    ],
+    "access_status": "Public preprint route; exact cited version where specified",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Bagley2023",
+    "author_year": "Bagley et al.(2023)",
+    "citation": "Bagley M. B. et al., 2023, CEERS Epoch 1 NIRCam Imaging: Reduction Methods and Simulations Enabling Early JWST Science Results. ApJL, 946, L12. doi:10.3847/2041-8213/acbb08",
+    "primary_url": "https://doi.org/10.3847/2041-8213/acbb08",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2211.02495"
+      ]
+    ],
+    "access_status": "Public preprint route (alternate to cited edition)",
+    "legacy_id": "P03",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Bennouna2025",
+    "author_year": "Bennouna et al.(2025)",
+    "citation": "Bennouna O., Bennouna A., Amin S., Ozdaglar A., 2025, What Data Enables Optimal Decisions? An Exact Characterization for Linear Optimization. Advances in Neural Information Processing Systems 38. https://proceedings.neurips.cc/paper_files/paper/2025/hash/f2865c76810f9f702f52fd3e4150a296-Abstract-Conference.html",
+    "primary_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f2865c76810f9f702f52fd3e4150a296-Abstract-Conference.html",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2505.21692"
+      ]
+    ],
+    "access_status": "NeurIPS proceedings and public preprint route",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Benson2025",
+    "author_year": "Benson et al.(2025)",
+    "citation": "Benson D., Komarath B., Mande N., Nalli S. S., Sarma J., Sreenivasaiah K., 2025, Sensitivity and Query Complexity Under Uncertainty. 50th MFCS, LIPIcs 345, Article 17, 17:1–17:17. doi:10.4230/LIPIcs.MFCS.2025.17.",
+    "primary_url": "https://doi.org/10.4230/LIPIcs.MFCS.2025.17",
+    "additional_links": [
+      [
+        "Full-text PDF link",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol345-mfcs2025/LIPIcs.MFCS.2025.17/LIPIcs.MFCS.2025.17.pdf"
+      ]
+    ],
+    "access_status": "External full-text route found; redistribution rights not inferred",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Bertin1996",
+    "author_year": "Bertin and Arnouts(1996)",
+    "citation": "Bertin E., Arnouts S., 1996, SExtractor: Software for source extraction. A&AS, 117, 393–404. doi:10.1051/aas:1996164",
+    "primary_url": "https://doi.org/10.1051/aas:1996164",
+    "additional_links": [
+      [
+        "Full-text PDF link",
+        "https://aas.aanda.org/articles/aas/pdf/1996/08/ds1060.pdf"
+      ]
+    ],
+    "access_status": "External full-text route found; redistribution rights not inferred",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "BertinDocs",
+    "author_year": "Bertin(n.d.)",
+    "citation": "Bertin E., n.d., SExtractor documentation: Modeling the background; Aperture photometry. https://sextractor.readthedocs.io/en/latest/Background.html ; https://sextractor.readthedocs.io/en/latest/Photom.html (accessed 14 November 2026)",
+    "primary_url": "https://sextractor.readthedocs.io/en/latest/Background.html",
+    "additional_links": [
+      [
+        "Cited source",
+        "https://sextractor.readthedocs.io/en/latest/Photom.html"
+      ]
+    ],
+    "access_status": "Official source / proceedings / documentation",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Bramich2013",
+    "author_year": "Bramich et al.(2013)",
+    "citation": "Bramich D. M. et al., 2013, Difference image analysis: extension to a spatially varying photometric scale factor and other considerations. MNRAS, 428, 2275–2289. doi:10.1093/mnras/sts184",
+    "primary_url": "https://doi.org/10.1093/mnras/sts184",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/1210.2926"
+      ]
+    ],
+    "access_status": "Public preprint route (alternate to cited edition)",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Chandrasekaran2011",
+    "author_year": "Chandrasekaran et al.(2011)",
+    "citation": "Chandrasekaran K., Karp R., Moreno-Centeno E., Vempala S., 2011, Algorithms for Implicit Hitting Set Problems. Proceedings of the Twenty-Second Annual ACM-SIAM Symposium on Discrete Algorithms, 614–629. doi:10.1137/1.9781611973082.48.",
+    "primary_url": "https://doi.org/10.1137/1.9781611973082.48",
+    "additional_links": [
+      [
+        "Full-text PDF link",
+        "https://karthik.ise.illinois.edu/pubs/implicit-hitting-set.pdf"
+      ]
+    ],
+    "access_status": "External full-text route found; redistribution rights not inferred",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Chvatal1979",
+    "author_year": "Chvátal(1979)",
+    "citation": "Chvátal V., 1979, A greedy heuristic for the set-covering problem. Mathematics of Operations Research, 4(3), 233–235. doi:10.1287/moor.4.3.233.",
+    "primary_url": "https://doi.org/10.1287/moor.4.3.233",
+    "additional_links": [
+      [
+        "Full-text PDF link",
+        "https://people.stfx.ca/tjsmith/lec/W25CSCI435/Chv79.pdf"
+      ]
+    ],
+    "access_status": "External full-text route found; redistribution rights not inferred",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Cooray2020",
+    "author_year": "Cooray et al.(2020)",
+    "citation": "Cooray S., Takeuchi T. T., Yoda M., Sorai K., 2020, A method for unmasking incomplete astronomical signals: Application to the CO Multi-line Imaging of Nearby Galaxies project. PASJ, 72(4), 61. doi:10.1093/pasj/psaa038.",
+    "primary_url": "https://doi.org/10.1093/pasj/psaa038",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2004.06979"
+      ]
+    ],
+    "access_status": "Public preprint route (alternate to cited edition)",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Deshpande2013",
+    "author_year": "Deshpande et al.(2013)",
+    "citation": "Deshpande A., Hellerstein L., Kletenik D., 2013, Approximation Algorithms for Stochastic Boolean Function Evaluation and Stochastic Submodular Set Cover. arXiv:1303.0726v2 (version consulted). https://arxiv.org/abs/1303.0726v2",
+    "primary_url": "https://arxiv.org/abs/1303.0726v2",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/1303.0726v2"
+      ]
+    ],
+    "access_status": "Public preprint route; exact cited version where specified",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Feder2003",
+    "author_year": "Feder et al.(2003)",
+    "citation": "Feder T., Motwani R., Panigrahy R., Olston C., Widom J., 2003, Computing the Median with Uncertainty. SIAM Journal on Computing, 32(2), 538–547. doi:10.1137/S0097539701395668.",
+    "primary_url": "https://doi.org/10.1137/S0097539701395668",
+    "additional_links": [
+      [
+        "Source / repository page",
+        "https://cs.stanford.edu/people/widom/pubs.html"
+      ]
+    ],
+    "access_status": "Publisher DOI and author publications page; extended-version repository link could not be opened during this check",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Ferson2007",
+    "author_year": "Ferson et al.(2007)",
+    "citation": "Ferson S., Kreinovich V., Hajagos J., Oberkampf W. L., Ginzburg L., 2007, Experimental Uncertainty Estimation and Statistics for Data Having Interval Uncertainty. Sandia National Laboratories, SAND2007-0939. doi:10.2172/910198.",
+    "primary_url": "https://doi.org/10.2172/910198",
+    "additional_links": [
+      [
+        "Source / repository page",
+        "https://www.sandia.gov/research/publications/details/experimental-uncertainty-estimation-and-statistics-for-data-having-interval-2007-05-01/"
+      ]
+    ],
+    "access_status": "Official Sandia report record / OSTI via DOI; full PDF availability not retested",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Franco2025",
+    "author_year": "Franco et al.(2025)",
+    "citation": "Franco M. et al., 2025, COSMOS-Web: Comprehensive Data Reduction for Wide-Area JWST NIRCam Imaging. arXiv:2506.03256v1. https://arxiv.org/abs/2506.03256v1 (version consulted).",
+    "primary_url": "https://arxiv.org/abs/2506.03256v1",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2506.03256v1"
+      ]
+    ],
+    "access_status": "Public preprint route; exact cited version where specified",
+    "legacy_id": "P04",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Halldorsson2021",
+    "author_year": "Halldórsson and de Lima(2021)",
+    "citation": "Halldórsson M. M., de Lima M. S., 2021, Query-competitive sorting with uncertainty. Theoretical Computer Science, 867, 50–67. doi:10.1016/j.tcs.2021.03.021.",
+    "primary_url": "https://doi.org/10.1016/j.tcs.2021.03.021",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2012.09475"
+      ]
+    ],
+    "access_status": "Public preprint route (alternate to cited edition)",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Hickey2001",
+    "author_year": "Hickey et al.(2001)",
+    "citation": "Hickey T., Ju Q., van Emden M. H., 2001, Interval arithmetic: From principles to implementation. Journal of the ACM, 48(5), 1038–1068. doi:10.1145/502102.502106.",
+    "primary_url": "https://doi.org/10.1145/502102.502106",
+    "additional_links": [
+      [
+        "Full-text PDF link",
+        "https://maarten.vanemden.com/Publications/hickeyJuvE.pdf"
+      ]
+    ],
+    "access_status": "External full-text route found; redistribution rights not inferred",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Hyndman1996",
+    "author_year": "Hyndman and Fan(1996)",
+    "citation": "Hyndman R. J., Fan Y., 1996, Sample Quantiles in Statistical Packages. The American Statistician, 50(4), 361–365. doi:10.1080/00031305.1996.10473566.",
+    "primary_url": "https://doi.org/10.1080/00031305.1996.10473566",
+    "additional_links": [
+      [
+        "Full-text PDF link",
+        "https://robjhyndman.com/papers/sample_quantiles.pdf"
+      ]
+    ],
+    "access_status": "External full-text route found; redistribution rights not inferred",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Ignatiev2021",
+    "author_year": "Ignatiev et al.(2021)",
+    "citation": "Ignatiev A., Narodytska N., Asher N., Marques-Silva J., 2021, From Contrastive to Abductive Explanations and Back Again. AIxIA 2020 – Advances in Artificial Intelligence, LNCS 12414, 335–355. doi:10.1007/978-3-030-77091-4_21.",
+    "primary_url": "https://doi.org/10.1007/978-3-030-77091-4_21",
+    "additional_links": [
+      [
+        "Full-text PDF link",
+        "https://alexeyignatiev.github.io/assets/pdf/inams-aiia20-preprint.pdf"
+      ]
+    ],
+    "access_status": "External full-text route found; redistribution rights not inferred",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Jaulin2009",
+    "author_year": "Jaulin(2009)",
+    "citation": "Jaulin L., 2009, Robust set-membership state estimation; application to underwater robotics. Automatica, 45(1), 202–206. doi:10.1016/j.automatica.2008.06.013.",
+    "primary_url": "https://doi.org/10.1016/j.automatica.2008.06.013",
+    "additional_links": [
+      [
+        "Full-text PDF link",
+        "https://webperso.ensta.fr/jaulin/paper_sauce_automatica.pdf"
+      ]
+    ],
+    "access_status": "External full-text route found; redistribution rights not inferred",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Johnson2026",
+    "author_year": "Johnson et al.(2026)",
+    "citation": "Johnson B. D. et al., 2026, JWST Advanced Deep Extragalactic Survey (JADES) Data Release 5: NIRCam Imaging in GOODS-S and GOODS-N. arXiv:2601.15954. https://arxiv.org/abs/2601.15954",
+    "primary_url": "https://arxiv.org/abs/2601.15954",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2601.15954"
+      ]
+    ],
+    "access_status": "Public preprint route; exact cited version where specified",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Khanna2001",
+    "author_year": "Khanna and Tan(2001)",
+    "citation": "Khanna S., Tan W.-C., 2001, On Computing Functions with Uncertainty. Proceedings of the 20th ACM SIGMOD-SIGACT-SIGART Symposium on Principles of Database Systems (PODS), 171–182. doi:10.1145/375551.375577.",
+    "primary_url": "https://doi.org/10.1145/375551.375577",
+    "additional_links": [
+      [
+        "Full-text PDF link",
+        "https://www.cs.princeton.edu/courses/archive/spr04/cos598B/bib/KhannaT.pdf"
+      ]
+    ],
+    "access_status": "External full-text route found; redistribution rights not inferred",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Li2021",
+    "author_year": "Li and Oliva(2021)",
+    "citation": "Li Y., Oliva J., 2021, Active Feature Acquisition with Generative Surrogate Models. Proceedings of Machine Learning Research, 139, 6450–6459. https://proceedings.mlr.press/v139/li21p.html",
+    "primary_url": "https://proceedings.mlr.press/v139/li21p.html",
+    "additional_links": [],
+    "access_status": "Open proceedings landing page",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Manski2005",
+    "author_year": "Manski(2005)",
+    "citation": "Manski C. F., 2005, Partial identification with missing data: concepts and findings. International Journal of Approximate Reasoning, 39(2–3), 151–165. doi:10.1016/j.ijar.2004.10.006.",
+    "primary_url": "https://doi.org/10.1016/j.ijar.2004.10.006",
+    "additional_links": [
+      [
+        "Source / repository page",
+        "https://www.sciencedirect.com/science/article/pii/S0888613X04001124"
+      ]
+    ],
+    "access_status": "Publisher open archive indicated; follow publisher link",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "PhotutilsDocs",
+    "author_year": "Photutils developers(n.d.)",
+    "citation": "Photutils developers, n.d., Aperture Photometry: local background subtraction and aperture/pixel overlap. https://photutils.readthedocs.io/en/stable/user_guide/aperture.html (accessed 14 November 2026)",
+    "primary_url": "https://photutils.readthedocs.io/en/stable/user_guide/aperture.html",
+    "additional_links": [],
+    "access_status": "Official source / proceedings / documentation",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Quost2021",
+    "author_year": "Quost(2021)",
+    "citation": "Quost B., 2021, Decision-making from Partial Instances by Active Feature Querying. Proceedings of Machine Learning Research, 147, 264–272. https://proceedings.mlr.press/v147/quost21a.html",
+    "primary_url": "https://proceedings.mlr.press/v147/quost21a.html",
+    "additional_links": [],
+    "access_status": "Open proceedings landing page",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Remazeilles2011",
+    "author_year": "Remazeilles et al.(2011)",
+    "citation": "Remazeilles M., Delabrouille J., Cardoso J.-F., 2011, CMB and SZ effect separation with constrained Internal Linear Combinations. MNRAS, 410, 2481–2487. doi:10.1111/j.1365-2966.2010.17624.x",
+    "primary_url": "https://doi.org/10.1111/j.1365-2966.2010.17624.x",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/1006.5599"
+      ]
+    ],
+    "access_status": "Public preprint route (alternate to cited edition)",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Robertson2026",
+    "author_year": "Robertson et al.(2026)",
+    "citation": "Robertson B. E. et al., 2026, JWST Advanced Deep Extragalactic Survey (JADES) Data Release 5: Photometric Catalog. arXiv:2601.15956. https://arxiv.org/abs/2601.15956",
+    "primary_url": "https://arxiv.org/abs/2601.15956",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2601.15956"
+      ]
+    ],
+    "access_status": "Public preprint route; exact cited version where specified",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Saydjari2022",
+    "author_year": "Saydjari and Finkbeiner(2022)",
+    "citation": "Saydjari A. K., Finkbeiner D. P., 2022, Photometry on Structured Backgrounds: Local Pixelwise Infilling by Regression. doi:10.3847/1538-4357/ac6875; arXiv:2201.07246.",
+    "primary_url": "https://doi.org/10.3847/1538-4357/ac6875",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2201.07246"
+      ]
+    ],
+    "access_status": "Public preprint route; exact cited version where specified",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Schlawin2020",
+    "author_year": "Schlawin et al.(2020)",
+    "citation": "Schlawin E., Leisenring J., Misselt K., Greene T. P., McElwain M. W., Beatty T., Rieke M., 2020, JWST Noise Floor. I. Random Error Sources in JWST NIRCam Time Series. AJ, 160, 231. doi:10.3847/1538-3881/abb811.",
+    "primary_url": "https://doi.org/10.3847/1538-3881/abb811",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2010.03564"
+      ]
+    ],
+    "access_status": "Public preprint route (alternate to cited edition)",
+    "legacy_id": "P07",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "STScI2026",
+    "author_year": "STScI(2026)",
+    "citation": "Space Telescope Science Institute (STScI), 2026, JWST calibration pipeline, release 3.0.0: clean_flicker_noise implementation and step. https://github.com/spacetelescope/jwst/tree/3.0.0/jwst/clean_flicker_noise (accessed 14 November 2026)",
+    "primary_url": "https://github.com/spacetelescope/jwst/tree/3.0.0/jwst/clean_flicker_noise",
+    "additional_links": [],
+    "access_status": "Official source / proceedings / documentation",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "STScIDocs",
+    "author_year": "STScI(n.d.)",
+    "citation": "Space Telescope Science Institute (STScI), n.d., NIRCam 1/f Noise Removal Methods. JWST User Documentation. https://jwst-docs.stsci.edu/known-issues/nircam-known-issues/nircam-1-f-noise-removal-methods (accessed 14 November 2026)",
+    "primary_url": "https://jwst-docs.stsci.edu/known-issues/nircam-known-issues/nircam-1-f-noise-removal-methods",
+    "additional_links": [],
+    "access_status": "Official source / proceedings / documentation",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "VanDokkum2024",
+    "author_year": "van Dokkum and Pasha(2024)",
+    "citation": "van Dokkum P., Pasha I., 2024, A Robust and Simple Method for Filling in Masked Data in Astronomical Images. PASP, 136, 034503. doi:10.1088/1538-3873/ad2866.",
+    "primary_url": "https://doi.org/10.1088/1538-3873/ad2866",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2312.03064"
+      ]
+    ],
+    "access_status": "Public preprint route (alternate to cited edition)",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Wang2026",
+    "author_year": "Wang et al.(2026)",
+    "citation": "Wang L., Li B., Nie L., Yan Z., Chen X., Diao Y., Shan H., 2026, FiDeR: Denoising Astronomical Images at the Observational Resolution. arXiv:2611.01657 (preprint). https://arxiv.org/abs/2611.01657",
+    "primary_url": "https://arxiv.org/abs/2611.01657",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2611.01657"
+      ]
+    ],
+    "access_status": "Public preprint route; exact cited version where specified",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Wu2026",
+    "author_year": "Wu et al.(2026)",
+    "citation": "Wu Z. et al., 2026, JWST Advanced Deep Extragalactic Survey (JADES) Data Release 5: Wisp Subtraction with the Nonnegative Matrix Factorization Algorithm. AJ, 172, 105. doi:10.3847/1538-3881/ae8254; preprint arXiv:2601.15958",
+    "primary_url": "https://doi.org/10.3847/1538-3881/ae8254",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2601.15958"
+      ]
+    ],
+    "access_status": "Public preprint route; exact cited version where specified",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Goudfrooij2026",
+    "author_year": "Goudfrooij(2026)",
+    "citation": "Goudfrooij, P., 2026. Automatic 1/f Correction Parameter Value Determination from Scene Properties of NIRISS and NIRCam Images. JWST-STScI-009447, SM-12, dated 3 June 2026, released 22 June 2026. https://www.stsci.edu/files/live/sites/www/files/home/jwst/documentation/technical-documents/_documents/jwst-stsci-009447.pdf",
+    "primary_url": "https://www.stsci.edu/files/live/sites/www/files/home/jwst/documentation/technical-documents/_documents/jwst-stsci-009447.pdf",
+    "additional_links": [],
+    "access_status": "Official technical-report PDF link",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "STScIFlux",
+    "author_year": "STScI(n.d.c)",
+    "citation": "STScI, NIRCam Absolute Flux Calibration and Zeropoints. JWST User Documentation. https://jwst-docs.stsci.edu/jwst-near-infrared-camera/nircam-performance/nircam-absolute-flux-calibration-and-zeropoints (accessed 8 December 2026).",
+    "primary_url": "https://jwst-docs.stsci.edu/jwst-near-infrared-camera/nircam-performance/nircam-absolute-flux-calibration-and-zeropoints",
+    "additional_links": [],
+    "access_status": "Official source / proceedings / documentation",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Boyer2026",
+    "author_year": "Boyer et al.(2026)",
+    "citation": "Boyer M. L. et al., 2026. The James Webb Space Telescope Absolute Flux Calibration. VI. Near-Infrared Camera Imaging and Coronagraphy. arXiv:2608.08717. https://arxiv.org/abs/2608.08717",
+    "primary_url": "https://arxiv.org/abs/2608.08717",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2608.08717"
+      ]
+    ],
+    "access_status": "Public preprint route; exact cited version where specified",
+    "legacy_id": "P01",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "J20 cited",
+    "id": "Gordon2022",
+    "author_year": "Gordon et al.(2022)",
+    "citation": "Gordon K. D. et al., 2022. The James Webb Space Telescope Absolute Flux Calibration. I. Program Design and Calibrator Stars. arXiv:2204.06500. https://arxiv.org/abs/2204.06500",
+    "primary_url": "https://arxiv.org/abs/2204.06500",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2204.06500"
+      ]
+    ],
+    "access_status": "Public preprint route; exact cited version where specified",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P01",
+    "author_year": "Boyer et al. (2026)",
+    "citation": "The James Webb Space Telescope Absolute Flux Calibration. VI. Near-Infrared Camera Imaging and Coronagraphy",
+    "primary_url": "https://arxiv.org/abs/2608.08717",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2608.08717"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "Boyer2026",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P02",
+    "author_year": "Williams et al. (2024)",
+    "citation": "PHANGS-JWST: Data Processing Pipeline and First Full Public Data Release",
+    "primary_url": "https://arxiv.org/abs/2401.15142",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2401.15142"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P03",
+    "author_year": "Bagley et al. (2023)",
+    "citation": "CEERS Epoch 1 NIRCam Imaging: Reduction Methods and Simulations Enabling Early JWST Science Results",
+    "primary_url": "https://arxiv.org/abs/2211.02495",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2211.02495"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "Bagley2023",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P04",
+    "author_year": "Franco et al. (2026; legacy register year)",
+    "citation": "COSMOS-Web: Comprehensive Data Reduction for Wide-Area JWST NIRCam Imaging",
+    "primary_url": "https://arxiv.org/abs/2506.03256",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2506.03256"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "Franco2025",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P05",
+    "author_year": "Delabrosse et al. (2024)",
+    "citation": "JWST study of the DG Tau B disk wind candidate: I — Overview and Nested H2/CO outflows",
+    "primary_url": "https://arxiv.org/abs/2403.19400",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2403.19400"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P06",
+    "author_year": "Rauscher (2024)",
+    "citation": "NSClean: An Algorithm for Removing Correlated Noise from JWST NIRSpec Images",
+    "primary_url": "https://arxiv.org/abs/2306.03250",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2306.03250"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P07",
+    "author_year": "Schlawin et al. (2020)",
+    "citation": "JWST Noise Floor I: Random Error Sources in JWST NIRCam Time Series",
+    "primary_url": "https://arxiv.org/abs/2010.03564",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2010.03564"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "Schlawin2020",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P08",
+    "author_year": "Schlawin et al. (2020)",
+    "citation": "JWST Noise Floor II: Systematic Error Sources in JWST NIRCam Time Series",
+    "primary_url": "https://arxiv.org/abs/2010.03576",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2010.03576"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P09",
+    "author_year": "Fixsen, Moseley and Arendt (2000)",
+    "citation": "Calibrating Array Detectors",
+    "primary_url": "https://arxiv.org/abs/astro-ph/0002260",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/astro-ph/0002260"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P10",
+    "author_year": "Arendt, Fixsen and Moseley (2000)",
+    "citation": "Dithering Strategies for Efficient Self-Calibration of Imaging Arrays",
+    "primary_url": "https://arxiv.org/abs/astro-ph/0002258",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/astro-ph/0002258"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P11",
+    "author_year": "Casey et al. (2023)",
+    "citation": "COSMOS-Web: An Overview of the JWST Cosmic Origins Survey",
+    "primary_url": "https://arxiv.org/abs/2211.07865",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2211.07865"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P12",
+    "author_year": "Weaver et al. (2024)",
+    "citation": "The UNCOVER Survey: A first-look HST+JWST catalog of 60,000 galaxies near Abell 2744 and beyond",
+    "primary_url": "https://arxiv.org/abs/2301.02671",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2301.02671"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P13",
+    "author_year": "Rieke et al. (2023)",
+    "citation": "NIRCam Performance on JWST In Flight",
+    "primary_url": "https://arxiv.org/abs/2212.12069",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2212.12069"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P14",
+    "author_year": "Chastenet et al. (2024)",
+    "citation": "JWST MIRI and NIRCam observations of NGC 891 and its circumgalactic medium",
+    "primary_url": "https://arxiv.org/abs/2408.08026v1",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2408.08026v1"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P15",
+    "author_year": "Rigby et al. (2025 journal; 2023 v1)",
+    "citation": "JWST Early Release Science Program TEMPLATES: Targeting Extremely Magnified Panchromatic Lensed Arcs and their Extended Star formation",
+    "primary_url": "https://arxiv.org/abs/2312.10465v1",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2312.10465v1"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  },
+  {
+    "group": "Historical P01–P16",
+    "id": "P16",
+    "author_year": "Shuntov et al. (2025)",
+    "citation": "COSMOS2025: The COSMOS-Web galaxy catalog of photometry, morphology, redshifts, and physical parameters from JWST, HST, and ground-based imaging",
+    "primary_url": "https://arxiv.org/abs/2506.03243v1",
+    "additional_links": [
+      [
+        "arXiv PDF",
+        "https://arxiv.org/pdf/2506.03243v1"
+      ]
+    ],
+    "access_status": "Public preprint route; historical acquisition, not necessarily cited in J20",
+    "legacy_id": "",
+    "rights": "Link only; rights remain with source"
+  }
+]
