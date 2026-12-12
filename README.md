@@ -29,3 +29,7 @@ This scalar module does not retrieve MAST data, process FITS, calibrate JWST obs
 ## Availability and reuse
 
 The public application is separate from the complete manuscript, original observational data and protected research archive. The authors have not yet specified a software reuse license; no additional reuse license is granted by this README.
+
+## Exact companion v0.3 preview
+
+Open [exact-companion.html](docs/exact-companion.html) directly or download it as a standalone HTML file. It includes a separate exact-decimal Q95 upper margin calculator, asymmetric scalar error-radius sensitivity, a conditional symmetric pixel-error bridge, an Excel-compatible synthetic control CSV template, and an exhaustive small shared-position example. It returns only a strict negative certificate or NOT_CERTIFIED. The v0.2 numerical engine is preserved unchanged. This preview does not reproduce manuscript-scale results, prove physical realizability, or change reuse licensing. See `COMPANION_QA.json` for the executed synthetic checks and remaining browser/release gates.

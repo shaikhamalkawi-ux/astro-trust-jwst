@@ -1,0 +1,8 @@
+{
+  "synthetic_fixed_checks": 6,
+  "grid_boxes": 80,
+  "grid_completions_checked": 25448,
+  "grid_max_attained": 80,
+  "invalid_inputs_rejected": 5,
+  "scope": "New companion core executed in JavaScript isolate; finite synthetic grid is not proof, physical validation or manuscript reproduction. Browser UI not yet tested."
+}
