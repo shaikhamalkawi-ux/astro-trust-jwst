@@ -1,0 +1,19 @@
+{
+  "executed_commands_successful": 9,
+  "execution_boundary": "Initial combined run was interrupted by execution limit during J17 after P4 and J16 completed; then J17, J18 and J19 each completed separately. No continuous all-stage PASS claimed. Original outputs protected.",
+  "license": "pending; unchanged",
+  "original_source_scripts_verified": 13,
+  "p4_tamper_rejections": 5,
+  "p4_verifier": "PASS",
+  "physical_validation": "HOLD",
+  "public_input_archive": "NOT_DISTRIBUTED",
+  "python": "3.13.5",
+  "scope": "Archived ledger-level arithmetic reproduction; no new FITS, no physical validation, no new scientific results; optional figures not rerun.",
+  "stage_json_matches": {
+    "j16": 4,
+    "j17": 3,
+    "j18": 4,
+    "j19": 2
+  },
+  "total_json_byte_identical": 13
+}

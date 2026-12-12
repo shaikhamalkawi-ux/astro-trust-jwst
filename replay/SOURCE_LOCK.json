@@ -1,0 +1,43 @@
+{
+  "j20_archive_sha256": "d6ce0f27cc6c38d65afd6d922e85ac0ee029efd88bc2f2182ffdde2b42a54548",
+  "sources": {
+    "j16": {
+      "archive_sha256": "38f51c78c9deb3d8dc8e033a66f04ca05a4206df35c53242cfb48a5b93ff4970",
+      "scripts": {
+        "benchmark.py": "4f62c3d5d64ca6976c4344e8940ad7fff8ab5943332e653af0fdce128e100ad4",
+        "plot_benchmark.py": "af9e6989ef69dd316341c523087e2677a0f8209ed7147d522b7e1b03419a228a",
+        "verify_benchmark.py": "864c3052a90deb78ea5e1e17c0dc96193acd736d108781173c5178e7ad1403fe"
+      }
+    },
+    "j17": {
+      "archive_sha256": "a60e4c0a110b708a397fe007f1d6017c9585983df3f21c4a94b0aae34e535e36",
+      "scripts": {
+        "plot_stress.py": "c08ebf1cf06d570764260f93d862568247b66d3f3c72355c130a88a6818995ad",
+        "stress.py": "50575936fa0f69456e9c895c22e9d9f933d1f012b7b9c25e8e8cd35e59e44d13",
+        "verify_stress.py": "d8df7ad246e9a1b32821fcd521cca8c9f460c6986afd9f3013c0a90e47fc3d6a"
+      }
+    },
+    "j18": {
+      "archive_sha256": "b5fa2b5e746a6e5f9f723978a71b96c3e5535290173cc5182d12e360b815a28d",
+      "scripts": {
+        "frontier.py": "c718287381b8655b526ba076c3dbe719ad5bc857c1ae17ee47026f883d4a6038",
+        "plot_frontier.py": "3138e338e9b57b0632c08deca9ba818acfd125a2946a3cd0a4f35639b78631fe",
+        "verify_frontier.py": "7d9976f6e02c0beeec708cdaab86c1d21a8e5b2b68a676313b01522fa990cfae"
+      }
+    },
+    "j19": {
+      "archive_sha256": "e37d39dacb77710a9232433502de37269dbc1b54b032a0ca10e68e18f6e7e4ae",
+      "scripts": {
+        "audit_pixel_bridge.py": "4c803ec03848fda387c1110a52aefd339254f5c2b12aec6cc2000218b6c7527c"
+      }
+    },
+    "p4": {
+      "archive_sha256": "765bfd440168baa019f8a4d6756df4dfac81f9ff2fc2fc87e398d16f9617e218",
+      "scripts": {
+        "joint_support.py": "bc0d44bbf91b4ae92460b1c4a39499f13e3200ffd0e03c584a8279b8125d5c38",
+        "test_rejection.py": "00d4ed35cd860297c9b8ee2416279812f21c1c15559c369c4e8c70ef1bedd750",
+        "verify_joint_exact.py": "c46c298477991f15fb0e45d59782ca2870790588ac12847dd9d923cbcf94e027"
+      }
+    }
+  }
+}
