@@ -1,5 +1,7 @@
 # ASTRO-TRUST — archived ledger replay companion
 
+> **Updated public access:** The original archive-only replay documented below is retained for provenance. A separate [public evidence bundle and replay driver](../public_evidence/README.md) now permit P4 and J16–J19 numerical replay without obtaining the private J20 package. See the public release for its scope and fresh QA.
+
 This **source-only** companion accompanies the exact bounds and shared-information budget methods. It contains 13 byte-identical archived Python scripts (P4, J16, J17, J18, J19), a new replay driver, a SHA-256 source lock, and a limited replay audit. The original browser companion is separate.
 
 ## What is included

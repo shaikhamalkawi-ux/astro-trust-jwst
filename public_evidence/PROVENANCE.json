@@ -1,0 +1,28 @@
+{
+  "derived_rate_inputs_not_distributed": {
+    "AUTOPARAM_RATE.fits": {
+      "bytes": 83975040,
+      "sha256": "a4d03341dfe4ff856e54c8e42d84214ecba9f576481dc27c6be2e5fa82e4a4df"
+    },
+    "MEDIAN_RATE.fits": {
+      "bytes": 83975040,
+      "sha256": "680c79188fe1ccfbcbf416eadb184a2fcf517a529a84933ea8777901433e8c06"
+    },
+    "OFF_RATE.fits": {
+      "bytes": 84009600,
+      "sha256": "8c072e1bf810a3f4b0ee1238332cd78c4731df76587255bcea09fa7b59e5663d"
+    }
+  },
+  "scope": "Source receipt inherited from archived project; public archive URL recorded, not retrieved in this release. Derived scientific ledgers only. No new license or redistribution of third-party FITS.",
+  "source_exposure": {
+    "bytes": 58777920,
+    "expected_readout": {
+      "NGROUPS": 6,
+      "NINTS": 1,
+      "READPATT": "MEDIUM2"
+    },
+    "filename": "jw02514008001_02201_00001_nrca1_uncal.fits",
+    "sha256": "c04b1c84a6b6cf98bfd926f27b63053113341a75e40fa64583e3498cdcb5db44",
+    "source_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw02514/jw02514008001/jw02514008001_02201_00001_nrca1_uncal.fits"
+  }
+}

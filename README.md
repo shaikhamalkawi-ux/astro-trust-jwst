@@ -39,3 +39,7 @@ Run `node companion_test.js` for synthetic smoke and 80-grid replay. Run `python
 ## Manuscript ledger replay (source only)
 
 See [`replay/README.md`](replay/README.md) for the original P4 and J16–J19 scientific scripts, source lock, one-command replay driver and executed QA. All 13 archived Python source files are byte-identical. The replay reproduced 13/13 numerical JSON outputs and verified the exact P4 support budget with five corruption rejections. Authorized, hash-pinned original J20 evidence is required; it is not included in the public repository. No new observations or FITS processing were performed. This source companion is distinct from the browser demonstrations and does not grant a new reuse license.
+
+## Public numerical evidence (J20)
+
+The [public evidence release](public_evidence/README.md) now supplies the exact numerical inputs required for the P4 and J16–J19 ledger-level replay without the private archive. Download the repository and run `python public_evidence/run_public_replay.py new_output`. All five stages were individually replayed with these reduced public inputs; 13/13 original result hashes matched. No FITS products or private archives are redistributed. Full observation-to-result reproduction and physical calibration remain outside this release.

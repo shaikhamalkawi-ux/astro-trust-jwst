@@ -1,0 +1,59 @@
+{
+  "executed_stages": {
+    "j16": {
+      "all_match": true,
+      "commands": 2,
+      "matched_outputs": 4,
+      "status": "PASS"
+    },
+    "j17": {
+      "all_match": true,
+      "commands": 2,
+      "matched_outputs": 3,
+      "status": "PASS"
+    },
+    "j18": {
+      "all_match": true,
+      "commands": 2,
+      "matched_outputs": 4,
+      "status": "PASS"
+    },
+    "j19": {
+      "all_match": true,
+      "commands": 1,
+      "matched_outputs": 2,
+      "status": "PASS"
+    },
+    "p4": {
+      "all_match": true,
+      "commands": 2,
+      "matched_outputs": 0,
+      "proof": {
+        "centres": 2049,
+        "completed_support_range": [
+          30,
+          34
+        ],
+        "contexts": 44,
+        "dual_weighted_deficit": "687",
+        "exact_lower_bound": "412",
+        "exact_penalty": "275",
+        "footprint_pairs_checked": 2098176,
+        "interpretation": "Exact conditional shared-offset support budget, not physically recoverable pixels, acquisition savings or flux accuracy.",
+        "nonzero_dual_multipliers": 18,
+        "options_checked": 1936,
+        "packet_rows": 5468,
+        "selected_centres": 246,
+        "separately_optimized_context_sum": 1083,
+        "status": "PASS_EXACT_RATIONAL",
+        "witness_cost": 412
+      },
+      "status": "PASS"
+    }
+  },
+  "input_leaf_count": 13,
+  "original_scripts_verified": 13,
+  "scope": "All stages run individually against the reduced public archive, no private J20 needed; temporary copies only substitute container hashes. No FITS processing or physical validation.",
+  "status": "PASS",
+  "total_matched_outputs": 13
+}
