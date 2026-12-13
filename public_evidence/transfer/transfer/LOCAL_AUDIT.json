@@ -1,0 +1,141 @@
+{
+  "rate_files": 9,
+  "return_manifest_members": 104,
+  "scope": "Stored RATEs reread locally; exact verification and original selector/grid replay; original Detector1 run not independently repeated; full raw bytes not reread locally; CRDS named reference hashes reviewed from receipts, not retrieved; historical registry incomplete; conditional scalar model only.",
+  "slots": [
+    {
+      "admitted_sources": 14,
+      "background_measurement_pass": 2512,
+      "contexts": 84,
+      "grid_rows": 7140,
+      "max_exact_controls": 2,
+      "n_complete_reference": 0,
+      "named_common_pairs": 59,
+      "packet_count": 2091,
+      "rate_hashes": {
+        "AUTOPARAM": "c81d14128444da3888d1664c9b936a9cfcafe43ce3598a925df4b02c6194e6b7",
+        "MEDIAN": "03df1489e72aabcaecc8046a7e1b0796769a219cedfa7a6f315914847eaba70a",
+        "OFF": "8594b2304503ee50eca3f9af849391696accd13defdaa9ecfe6ec7a9f5a4576f"
+      },
+      "raw": "jw07583001001_02101_00001_nrca1_uncal.fits",
+      "raw_sha256": "29994141bb8fd5f8f1a5531f3044685579d97640824dd4d765ebb40b84c637c0",
+      "slot": "PRIMARY_1",
+      "source_positions": 35,
+      "states": {
+        "OPPOSING_COMPLETIONS": 84
+      },
+      "status": "PASS_RATE_LEDGER_AND_SELECTOR_REVIEW",
+      "support_contexts": 28,
+      "support_control_count_range": [
+        60,
+        88
+      ],
+      "support_under30": 0,
+      "unbounded_packets": 0,
+      "verifier": {
+        "aperture_intervals_rechecked": 6273,
+        "contexts": 84,
+        "contrast_bindings": 6273,
+        "endpoint_checks": 168,
+        "scope": "Independent arithmetic/packet verification on same stored RATEs and archived selection/screen ledgers. Not independent pipeline processing, physical validity, or human review.",
+        "states": {
+          "OPPOSING_COMPLETIONS": 84
+        },
+        "status": "PASS_INDEPENDENT_EXACT_ARITHMETIC_ON_RATE_ARRAYS",
+        "support_contexts": 28,
+        "witness_vectors": 168
+      }
+    },
+    {
+      "admitted_sources": 18,
+      "background_measurement_pass": 11,
+      "contexts": 108,
+      "grid_rows": 7140,
+      "max_exact_controls": 0,
+      "n_complete_reference": 0,
+      "named_common_pairs": 59,
+      "packet_count": 1,
+      "rate_hashes": {
+        "AUTOPARAM": "87be6312459c6c8a053c56f26d93ae5ebd0e269caecc54818869889a6caf3b21",
+        "MEDIAN": "2320cf9778de942b2caac2942b814ce7046e499e0cf4cf35f001fa6ce460782a",
+        "OFF": "021e9ef4b4eac1ebcaebae3bc60b4f4a34efe1ba8c3b22eec70b9f11ae41464e"
+      },
+      "raw": "jw07763001001_02101_00001_nrca1_uncal.fits",
+      "raw_sha256": "8ebaca42a2faafa0a6ec0718476beb831cdaa0b411472161bb553b3d12124eb1",
+      "slot": "PRIMARY_2",
+      "source_positions": 35,
+      "states": {
+        "HOLD_INSUFFICIENT_OR_UNBOUNDED": 108
+      },
+      "status": "PASS_RATE_LEDGER_AND_SELECTOR_REVIEW",
+      "support_contexts": 36,
+      "support_control_count_range": [
+        0,
+        1
+      ],
+      "support_under30": 36,
+      "unbounded_packets": 0,
+      "verifier": {
+        "aperture_intervals_rechecked": 3,
+        "contexts": 108,
+        "contrast_bindings": 3,
+        "endpoint_checks": 0,
+        "scope": "Independent arithmetic/packet verification on same stored RATEs and archived selection/screen ledgers. Not independent pipeline processing, physical validity, or human review.",
+        "states": {
+          "HOLD_INSUFFICIENT_OR_UNBOUNDED": 108
+        },
+        "status": "PASS_INDEPENDENT_EXACT_ARITHMETIC_ON_RATE_ARRAYS",
+        "support_contexts": 36,
+        "witness_vectors": 0
+      }
+    },
+    {
+      "admitted_sources": 22,
+      "background_measurement_pass": 522,
+      "contexts": 132,
+      "grid_rows": 7140,
+      "max_exact_controls": 8,
+      "n_complete_reference": 0,
+      "named_common_pairs": 59,
+      "packet_count": 548,
+      "rate_hashes": {
+        "AUTOPARAM": "5c7323fd7a0cb8234e8c6b1e02da183d2f31902d1b4f335e5feb14d8bd9ca5a1",
+        "MEDIAN": "aec5ddb5bebf86bf0af80ff38b2240181a7718dafcff6a2643b9084516870419",
+        "OFF": "83c7879e8593f6d90eb9c791f771ff45342b5ca4f2545ec7e4549f48fdf5d1ab"
+      },
+      "raw": "jw09258014001_04103_00001_nrcb1_uncal.fits",
+      "raw_sha256": "fe94c7b886213c76d2ad2496747862d8ce286a2606f81ef7ee4a62377ea45a17",
+      "slot": "SECONDARY_DETECTOR",
+      "source_positions": 35,
+      "states": {
+        "CERTIFIED_NOT_ABOVE": 19,
+        "HOLD_INSUFFICIENT_OR_UNBOUNDED": 108,
+        "OPPOSING_COMPLETIONS": 5
+      },
+      "status": "PASS_RATE_LEDGER_AND_SELECTOR_REVIEW",
+      "support_contexts": 44,
+      "support_control_count_range": [
+        0,
+        61
+      ],
+      "support_under30": 36,
+      "unbounded_packets": 0,
+      "verifier": {
+        "aperture_intervals_rechecked": 1644,
+        "contexts": 132,
+        "contrast_bindings": 1644,
+        "endpoint_checks": 48,
+        "scope": "Independent arithmetic/packet verification on same stored RATEs and archived selection/screen ledgers. Not independent pipeline processing, physical validity, or human review.",
+        "states": {
+          "CERTIFIED_NOT_ABOVE": 19,
+          "HOLD_INSUFFICIENT_OR_UNBOUNDED": 108,
+          "OPPOSING_COMPLETIONS": 5
+        },
+        "status": "PASS_INDEPENDENT_EXACT_ARITHMETIC_ON_RATE_ARRAYS",
+        "support_contexts": 44,
+        "witness_vectors": 29
+      }
+    }
+  ],
+  "status": "PASS"
+}

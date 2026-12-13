@@ -1,0 +1,101 @@
+{
+  "status": "VERIFIED_STORED_RATE_INVENTORY; ZENODO_DEPOSIT_PENDING",
+  "scientific_baseline": "J23",
+  "editorial_baseline": "J23-EP1",
+  "scope": "Nine derived RATE arrays used in the three-exposure transfer study. Source URLs point to original public MAST-hosted archive products. The prepared inventory is not an uploaded dataset.",
+  "source_archive_sha256": "74fc023441df0718cb94cd5f17996739c14f833cb226703c67f410aa8457b6b4",
+  "count": 9,
+  "total_bytes": 755795520,
+  "records": [
+    {
+      "slot": "PRIMARY_1",
+      "branch": "OFF",
+      "deposit_filename": "jw07583001001_02101_00001_nrca1_off_rate.fits",
+      "bytes": 84009600,
+      "sha256": "8594b2304503ee50eca3f9af849391696accd13defdaa9ecfe6ec7a9f5a4576f",
+      "raw_source_filename": "jw07583001001_02101_00001_nrca1_uncal.fits",
+      "raw_source_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw07583/jw07583001001/jw07583001001_02101_00001_nrca1_uncal.fits",
+      "raw_source_sha256": "29994141bb8fd5f8f1a5531f3044685579d97640824dd4d765ebb40b84c637c0"
+    },
+    {
+      "slot": "PRIMARY_1",
+      "branch": "MEDIAN",
+      "deposit_filename": "jw07583001001_02101_00001_nrca1_median_rate.fits",
+      "bytes": 83972160,
+      "sha256": "03df1489e72aabcaecc8046a7e1b0796769a219cedfa7a6f315914847eaba70a",
+      "raw_source_filename": "jw07583001001_02101_00001_nrca1_uncal.fits",
+      "raw_source_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw07583/jw07583001001/jw07583001001_02101_00001_nrca1_uncal.fits",
+      "raw_source_sha256": "29994141bb8fd5f8f1a5531f3044685579d97640824dd4d765ebb40b84c637c0"
+    },
+    {
+      "slot": "PRIMARY_1",
+      "branch": "AUTOPARAM",
+      "deposit_filename": "jw07583001001_02101_00001_nrca1_autoparam_rate.fits",
+      "bytes": 83975040,
+      "sha256": "c81d14128444da3888d1664c9b936a9cfcafe43ce3598a925df4b02c6194e6b7",
+      "raw_source_filename": "jw07583001001_02101_00001_nrca1_uncal.fits",
+      "raw_source_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw07583/jw07583001001/jw07583001001_02101_00001_nrca1_uncal.fits",
+      "raw_source_sha256": "29994141bb8fd5f8f1a5531f3044685579d97640824dd4d765ebb40b84c637c0"
+    },
+    {
+      "slot": "PRIMARY_2",
+      "branch": "OFF",
+      "deposit_filename": "jw07763001001_02101_00001_nrca1_off_rate.fits",
+      "bytes": 83972160,
+      "sha256": "021e9ef4b4eac1ebcaebae3bc60b4f4a34efe1ba8c3b22eec70b9f11ae41464e",
+      "raw_source_filename": "jw07763001001_02101_00001_nrca1_uncal.fits",
+      "raw_source_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw07763/jw07763001001/jw07763001001_02101_00001_nrca1_uncal.fits",
+      "raw_source_sha256": "8ebaca42a2faafa0a6ec0718476beb831cdaa0b411472161bb553b3d12124eb1"
+    },
+    {
+      "slot": "PRIMARY_2",
+      "branch": "MEDIAN",
+      "deposit_filename": "jw07763001001_02101_00001_nrca1_median_rate.fits",
+      "bytes": 83972160,
+      "sha256": "2320cf9778de942b2caac2942b814ce7046e499e0cf4cf35f001fa6ce460782a",
+      "raw_source_filename": "jw07763001001_02101_00001_nrca1_uncal.fits",
+      "raw_source_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw07763/jw07763001001/jw07763001001_02101_00001_nrca1_uncal.fits",
+      "raw_source_sha256": "8ebaca42a2faafa0a6ec0718476beb831cdaa0b411472161bb553b3d12124eb1"
+    },
+    {
+      "slot": "PRIMARY_2",
+      "branch": "AUTOPARAM",
+      "deposit_filename": "jw07763001001_02101_00001_nrca1_autoparam_rate.fits",
+      "bytes": 83975040,
+      "sha256": "87be6312459c6c8a053c56f26d93ae5ebd0e269caecc54818869889a6caf3b21",
+      "raw_source_filename": "jw07763001001_02101_00001_nrca1_uncal.fits",
+      "raw_source_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw07763/jw07763001001/jw07763001001_02101_00001_nrca1_uncal.fits",
+      "raw_source_sha256": "8ebaca42a2faafa0a6ec0718476beb831cdaa0b411472161bb553b3d12124eb1"
+    },
+    {
+      "slot": "SECONDARY_DETECTOR",
+      "branch": "OFF",
+      "deposit_filename": "jw09258014001_04103_00001_nrcb1_off_rate.fits",
+      "bytes": 83972160,
+      "sha256": "83c7879e8593f6d90eb9c791f771ff45342b5ca4f2545ec7e4549f48fdf5d1ab",
+      "raw_source_filename": "jw09258014001_04103_00001_nrcb1_uncal.fits",
+      "raw_source_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09258/jw09258014001/jw09258014001_04103_00001_nrcb1_uncal.fits",
+      "raw_source_sha256": "fe94c7b886213c76d2ad2496747862d8ce286a2606f81ef7ee4a62377ea45a17"
+    },
+    {
+      "slot": "SECONDARY_DETECTOR",
+      "branch": "MEDIAN",
+      "deposit_filename": "jw09258014001_04103_00001_nrcb1_median_rate.fits",
+      "bytes": 83972160,
+      "sha256": "aec5ddb5bebf86bf0af80ff38b2240181a7718dafcff6a2643b9084516870419",
+      "raw_source_filename": "jw09258014001_04103_00001_nrcb1_uncal.fits",
+      "raw_source_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09258/jw09258014001/jw09258014001_04103_00001_nrcb1_uncal.fits",
+      "raw_source_sha256": "fe94c7b886213c76d2ad2496747862d8ce286a2606f81ef7ee4a62377ea45a17"
+    },
+    {
+      "slot": "SECONDARY_DETECTOR",
+      "branch": "AUTOPARAM",
+      "deposit_filename": "jw09258014001_04103_00001_nrcb1_autoparam_rate.fits",
+      "bytes": 83975040,
+      "sha256": "5c7323fd7a0cb8234e8c6b1e02da183d2f31902d1b4f335e5feb14d8bd9ca5a1",
+      "raw_source_filename": "jw09258014001_04103_00001_nrcb1_uncal.fits",
+      "raw_source_url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09258/jw09258014001/jw09258014001_04103_00001_nrcb1_uncal.fits",
+      "raw_source_sha256": "fe94c7b886213c76d2ad2496747862d8ce286a2606f81ef7ee4a62377ea45a17"
+    }
+  ]
+}

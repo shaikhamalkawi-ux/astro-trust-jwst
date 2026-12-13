@@ -51,3 +51,7 @@ The [exact companion](https://shaikhamalkawi-ux.github.io/astro-trust-jwst/exact
 ## Research papers and references
 
 The [searchable reference library](https://shaikhamalkawi-ux.github.io/astro-trust-jwst/references.html) is linked from both browser applications. It covers all 38 J20 cited records and the historical P01–P16 collection (four overlaps; 50 distinct records, 54 listings). The [CSV and JSON registers](references/) provide source and identified full-text routes. Third-party PDFs are not mirrored, external full-text availability is not guaranteed, and historical references are distinguished from the cited bibliography. The numerical code and input data remain unchanged.
+
+## Additional F115W cross-exposure evidence
+
+See the [cross-exposure verification archive](public_evidence/transfer/README.md) for the three additional exposures, their exact numerical ledgers, source identities and replay instructions. The frozen test includes 19 certified non-exceedances, 89 opposing-completion cases and 216 insufficient-control cases among 324 dependent contexts. Full RATE FITS arrays are intended for a separate controlled-access data deposit; no new DOI or physical-calibration claim is made.

@@ -28,3 +28,7 @@ This enables public ledger-level numerical reproduction of the specified five st
 ## Post-result percentile and completeness diagnostic
 
 See [`qk/README.md`](qk/README.md) for the independently rechecked exact sensitivity calculation on the frozen public ledger. The primary Q95 and 30-control definition is unchanged. No new exposures or physical validation are claimed.
+
+## Additional F115W cross-exposure evidence
+
+See the [cross-exposure verification archive](transfer/README.md) for the three additional exposures, their exact numerical ledgers, source identities and replay instructions. The frozen test includes 19 certified non-exceedances, 89 opposing-completion cases and 216 insufficient-control cases among 324 dependent contexts. Full RATE FITS arrays are intended for a separate controlled-access data deposit; no new DOI or physical-calibration claim is made.

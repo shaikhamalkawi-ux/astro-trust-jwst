@@ -1,0 +1,38 @@
+{
+  "scope": "Rechecks scalar intervals, median-endpoint margins and witness vectors; does not re-read FITS or recheck lifting to pixel values. The inherited RATE-level verifier and records are separate.",
+  "slots": {
+    "PRIMARY_1": {
+      "contexts": 84,
+      "endpoint_checks": 168,
+      "packets": 2091,
+      "states": {
+        "OPPOSING_COMPLETIONS": 84
+      },
+      "support_contexts": 28,
+      "witness_vectors": 168
+    },
+    "PRIMARY_2": {
+      "contexts": 108,
+      "endpoint_checks": 0,
+      "packets": 1,
+      "states": {
+        "HOLD_INSUFFICIENT_OR_UNBOUNDED": 108
+      },
+      "support_contexts": 36,
+      "witness_vectors": 0
+    },
+    "SECONDARY_DETECTOR": {
+      "contexts": 132,
+      "endpoint_checks": 48,
+      "packets": 548,
+      "states": {
+        "CERTIFIED_NOT_ABOVE": 19,
+        "HOLD_INSUFFICIENT_OR_UNBOUNDED": 108,
+        "OPPOSING_COMPLETIONS": 5
+      },
+      "support_contexts": 44,
+      "witness_vectors": 29
+    }
+  },
+  "status": "PASS_STORED_SCALAR_LEDGER"
+}
