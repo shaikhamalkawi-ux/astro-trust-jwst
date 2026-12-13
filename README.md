@@ -1,4 +1,6 @@
-# ASTRO-TRUST — public scientific evidence workspace v0.2
+# Ghassan_Malkawi / ASTRO-TRUST — public scientific evidence workspace
+
+**[Ghassan_Malkawi — versioned research resources](Ghassan_Malkawi.md)**
 
 **[Open the web application](https://shaikhamalkawi-ux.github.io/astro-trust-jwst/)**
 
