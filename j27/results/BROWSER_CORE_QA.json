@@ -1,0 +1,31 @@
+{
+  "browser_export_independent_python": "PASS_EXACT_VERIFIED",
+  "invalid_or_corrupt_checks_per_fixture_run": 3,
+  "node_runtime": "22.16.0",
+  "private_full_replay": "PASS: 4 original outputs and 10 J27 artifacts; wall-clock times excluded",
+  "private_scalar_parity_boundaries": 954,
+  "private_scalar_parity_boxes": 477,
+  "python_small_boxes": {
+    "boxes": 360,
+    "endpoint_vectors": 40880,
+    "random_interior_vectors": 3600,
+    "status": "PASS",
+    "three_point_grid_vectors": 14520
+  },
+  "scope": "Exact numerical cross-language parity; no private input released; no FITS or physical calibration. Local browser interface test recorded separately.",
+  "status": "PASS",
+  "synthetic_browser_core_boundaries": 260,
+  "synthetic_browser_core_boxes": 130,
+  "synthetic_reveal": {
+    "baseline": {
+      "cost": 4,
+      "label": "ABOVE",
+      "prefix": 2
+    },
+    "enhanced": {
+      "cost": 0,
+      "label": "ABOVE",
+      "prefix": 0
+    }
+  }
+}

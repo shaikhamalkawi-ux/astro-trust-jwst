@@ -1,0 +1,11 @@
+{
+  "all_prefix_trees_verified": 216,
+  "certified_stops": 3534,
+  "full_reference_labels_correct": 1767,
+  "improved_paths": 6,
+  "paths": 1767,
+  "preceding_prefixes_refuted": 2014,
+  "proofs_used_in_stop_checks": 42,
+  "scope": "independent code path; no independent human or physical calibration",
+  "status": "PASS"
+}

@@ -1,0 +1,80 @@
+{
+  "all_any_tighter": 331,
+  "all_left_tighter": 327,
+  "all_max_width_reduction_percent": 15.379986836219931,
+  "all_median_width_reduction_percent": 4.8603042367570515,
+  "all_outside_median": 43,
+  "all_right_tighter": 327,
+  "all_uniform_above": 0,
+  "all_uniform_not_above": 104,
+  "contexts": 333,
+  "exact_boundary_optimizations": 666,
+  "groups": {
+    "02514": {
+      "any_tighter": 132,
+      "left_tighter": 132,
+      "max_width_reduction_percent": 8.01787036516801,
+      "median_width_reduction_percent": 4.344506535756739,
+      "n": 132,
+      "nodes": 30142,
+      "outside_median": 21,
+      "right_tighter": 132,
+      "uniform_above": 0,
+      "uniform_not_above": 45
+    },
+    "07583": {
+      "any_tighter": 84,
+      "left_tighter": 84,
+      "max_width_reduction_percent": 9.313723786368435,
+      "median_width_reduction_percent": 5.738260133682893,
+      "n": 84,
+      "nodes": 24334,
+      "outside_median": 0,
+      "right_tighter": 84,
+      "uniform_above": 0,
+      "uniform_not_above": 0
+    },
+    "09258": {
+      "any_tighter": 22,
+      "left_tighter": 22,
+      "max_width_reduction_percent": 15.379986836219931,
+      "median_width_reduction_percent": 4.911491207806021,
+      "n": 24,
+      "nodes": 842,
+      "outside_median": 13,
+      "right_tighter": 22,
+      "uniform_above": 0,
+      "uniform_not_above": 19
+    },
+    "COSMOS_01727_masked": {
+      "any_tighter": 87,
+      "left_tighter": 83,
+      "max_width_reduction_percent": 13.740967016840195,
+      "median_width_reduction_percent": 5.015518802750852,
+      "n": 87,
+      "nodes": 2036,
+      "outside_median": 9,
+      "right_tighter": 83,
+      "uniform_above": 0,
+      "uniform_not_above": 40
+    },
+    "GO01995_masked": {
+      "any_tighter": 6,
+      "left_tighter": 6,
+      "max_width_reduction_percent": 7.350167330269378,
+      "median_width_reduction_percent": 5.832697668739584,
+      "n": 6,
+      "nodes": 192,
+      "outside_median": 0,
+      "right_tighter": 6,
+      "uniform_above": 0,
+      "uniform_not_above": 0
+    }
+  },
+  "max_improvement_context": "09258|31|dilate10|OFF__TO__MEDIAN",
+  "max_nodes": 1935,
+  "natural_insufficient_hold": 216,
+  "node_cap_per_orientation": 100000,
+  "nodes": 57546,
+  "scope": "Retrospective exact scalar-box outer region; no new RATE re-extraction, observational detections or state changes."
+}

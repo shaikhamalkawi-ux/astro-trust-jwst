@@ -57,3 +57,7 @@ The [searchable reference library](https://shaikhamalkawi-ux.github.io/astro-tru
 ## Additional F115W cross-exposure evidence
 
 See the [cross-exposure verification archive](public_evidence/transfer/README.md) for the three additional exposures, their exact numerical ledgers, source identities and replay instructions. The frozen test includes 19 certified non-exceedances, 89 opposing-completion cases and 216 insufficient-control cases among 324 dependent contexts. Full RATE FITS arrays are intended for a separate controlled-access data deposit; no new DOI or physical-calibration claim is made.
+
+## Exact outer-region and matched-reveal resources (J27)
+
+Open the [exact-region and reveal companion](https://shaikhamalkawi-ux.github.io/astro-trust-jwst/exact-regions.html). The [J27 public source and aggregate evidence](j27/README.md) includes exact vertex optimization, independent proof checks, the historical matched-order replay source, a standalone Python entry point and synthetic CSV/JSON examples. Numerical parity was tested on 477 archived finite boxes and 130 synthetic boxes; the archived inputs are not released here. The recorded disclosure gain is limited to six of 1,767 dependent paths. See the 24-product RATE inventory and access boundary in the J27 documentation. The earlier tools and public ledgers remain unchanged. No private input archives, FITS binaries, unpublished manuscript, new software licence or Zenodo DOI are included.

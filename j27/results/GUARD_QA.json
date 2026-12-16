@@ -1,0 +1,6 @@
+{
+  "proof_mutations_rejected": 5,
+  "scope": "One real archived prefix with an artificial one-node limit; no claim about stress at default cap.",
+  "status": "PASS",
+  "tiny_cap_fail_closed": true
+}

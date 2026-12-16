@@ -1,0 +1,7 @@
+{
+  "boxes": 360,
+  "endpoint_vectors": 40880,
+  "random_interior_vectors": 3600,
+  "status": "PASS",
+  "three_point_grid_vectors": 14520
+}

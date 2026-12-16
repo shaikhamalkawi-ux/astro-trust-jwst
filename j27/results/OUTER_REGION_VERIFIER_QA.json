@@ -1,0 +1,10 @@
+{
+  "contexts": 333,
+  "control_intervals": 27006,
+  "corruptions_rejected": 5,
+  "exact_boundaries": 666,
+  "leaves": 29106,
+  "nodes": 57546,
+  "status": "PASS_EXACT_VERTEX_CERTIFICATES",
+  "strict_improvement_bands": 654
+}

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checks": [
+    "admission guard",
+    "synthetic exact positive and baseline unresolved",
+    "exact JSON proof export",
+    "CSV template download",
+    "synthetic reveal 4 to 0",
+    "cap fail closed",
+    "invalid interval rejected",
+    "scientific support HOLD",
+    "mobile fit",
+    "no page errors"
+  ],
+  "count": 10,
+  "browser": "local Chromium document injection; direct navigation blocked; not live deployment",
+  "scope": "Synthetic browser interaction and export; private parity checked separately in Node."
+}

@@ -1,0 +1,14 @@
+{
+  "boundaries": 288,
+  "contexts": 144,
+  "controls": 12726,
+  "max_reduction_percent": 10.591948419562254,
+  "median_reduction_percent": 4.260692921739906,
+  "new_measured_uniform_above": 0,
+  "nodes": 13330,
+  "old_classes": {
+    "AMBIGUOUS": 63,
+    "NOT_ABOVE": 81
+  },
+  "tighter": 144
+}
